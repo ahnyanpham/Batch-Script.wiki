@@ -220,6 +220,6 @@ try {
 
 ---
 
-**Viết bởi:** System Admin  
+**Viết bởi:** Leo 
 **Ngày:** 29/01/2026  
 **Version:** 1.0
